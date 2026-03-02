@@ -1,0 +1,2 @@
+# napcat_qqbot_js
+thesunle通过对语音转换系统乱叫，偶然编出来了这个js插件
